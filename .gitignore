@@ -1,0 +1,5 @@
+node_modules/
+dist/
+# Restricted-distribution material must never be committed:
+restricted/
+*.stp.json
